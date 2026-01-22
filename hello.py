@@ -1,2 +1,2 @@
 #program 1
-print("hello world")
+print("hola mundo")
